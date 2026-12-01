@@ -67,7 +67,7 @@ Agents are specialists without product memory. Each project should keep:
 
 `init` writes starters for those files only when they are missing.
 
-## Presets (v0.4.1)
+## Presets (v0.4.2)
 
 | Preset | Includes |
 |--------|----------|
@@ -78,6 +78,8 @@ Agents are specialists without product memory. Each project should keep:
 | **Security** | qa-security-validator |
 | **UI** | frontend-design (craft playbook), ui-ux agent, critique / polish / clarify / visual-system / decision-flow / surface-fit |
 | **Release** | SemVer (`/bump-version`), package updater, changelog-writer, `/write-changelog` |
+
+`style-alfred` is opt-in (skill, agent, and `/style-alfred`). It is not in a preset. To add it to a project that already has a lockfile, put `style-alfred` in `packages`, then run `update`.
 
 ## Recommended setup (2 steps)
 

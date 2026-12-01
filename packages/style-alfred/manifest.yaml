@@ -1,0 +1,24 @@
+id: style-alfred
+name: Style Alfred
+version: 0.1.2
+type: skill
+status: published
+targets:
+  - agent-devkit
+tools:
+  - cursor
+  - claude
+description: >
+  Rewrites messages and page copy in Alfred's voice (style Alfred).
+  Natural English, or natural Quebec French when the text is French.
+  Use for /style-alfred, "style Alfred", or when he asks to rewrite text.
+tags:
+  - voice
+  - writing
+  - copy
+origin: null
+publish:
+  strip:
+    - secrets
+    - private-paths
+    - experiments

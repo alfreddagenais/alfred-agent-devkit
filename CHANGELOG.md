@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- `style-alfred` 0.1.2: opt-in rewrite voice (skill, agent, `/style-alfred`). English stays natural English. French stays natural Quebec French. Not in a preset.
+
 ## 0.4.1
 
 ### Added

@@ -1,6 +1,6 @@
 {
   "name": "alfred-agent-devkit",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Installable AI agents, skills and commands. Packages, presets, adapters.",
   "type": "module",
   "bin": {
